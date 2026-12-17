@@ -1,5 +1,5 @@
 ---
-name: Ivan Castellanos
+name: Automated To Death
 image: "/images/yo.png"
 ---
 

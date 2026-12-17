@@ -1,7 +1,7 @@
 # ----
 # Site
 
-title: Ivanca's Blog
+title: Automated To Death
 url: "https://ivanca.github.io"
 baseurl:
 google_analytics_key:
@@ -10,13 +10,13 @@ disqus_shortname:
 
 # Values for the jekyll-seo-tag gem (https://github.com/jekyll/jekyll-seo-tag)
 logo: /siteicon.png
-description: Ivanca's personal blog about software development and various rants.
+description: Automated To Death is a journey through the end of the world.
 author:
   name:
   email:
   twitter: # twitter username without the @ symbol
 social:
-  name: Ivanca's Blog
+  name: Automated To Death
   links:
     - https://github.com/ivanca/ivanca.github.io
 

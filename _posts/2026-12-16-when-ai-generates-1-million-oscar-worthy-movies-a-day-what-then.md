@@ -3,7 +3,7 @@ title: So when AI generates 1 million oscar-worthy movies a day, what then?
 date: 2026-12-16 00:00:00
 categories:
   - AI
-author_staff_member: ivan-castellanos
+author_staff_member: automated-to-death
 image: "/images/agent-smith.png"
 background_image_path: "/images/agent-smith.png"
 large_header: false

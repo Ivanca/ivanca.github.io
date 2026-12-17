@@ -3,4 +3,4 @@ name: Ivan Castellanos
 image: "/images/yo.png"
 ---
 
-Ivan was born at a very young age, this has made a lot of people very angry and has been widely regarded as a bad move.
+Let's enjoy the collapse of civilization together, what else is there to do?  https://twitter.com/automated2death

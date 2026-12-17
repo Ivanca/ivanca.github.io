@@ -9,7 +9,7 @@ background_image_path: "/images/agent-smith.png"
 large_header: false
 ---
 
-Let's say the AI advocates "win",and then we don't even need prompts to generate 1 million Oscar-worthy movies a day, and they are truly great, truly masterpieces that trigger all the right spots in people's brains to say "yeah this is an Oscar-worthy movie", but that wouldn't matter much because there are too many, don't they?
+Let's say the AI advocates "win", and then we don't even need prompts to generate 1 million Oscar-worthy movies a day, and they are truly great, truly masterpieces that trigger all the right spots in people's brains to say "yeah this is an Oscar-worthy movie", but that wouldn't matter much because there are too many, don't they?
 
 So nobody would have time to watch them regardless of how good they are, right? Much less a marketing budget to make any of them popular enough to have a chance of catching people's attention. What will be the AI solution about the lack of time and interest humans present, perhaps some are planning to generate the viewers as well? Each fake viewer could be an agent with a full range of different personalities that tell us their opinion about each movie?
 

@@ -1,0 +1,14 @@
+---
+title: If I could enlist in a war against AI, I would, in a heartbeat.
+date: 2026-12-21 00:00:00
+categories:
+  - AI
+author_staff_member: automated-to-death
+image: "/images/agent-smith.png"
+background_image_path: "/images/agent-smith.png"
+large_header: false
+---
+
+What do you think happened to the teen boys and girls who were dreaming about becoming 3D modelers after it was shown in recent days that the latest OpenAI model can create the most perfect and complete scenes in Blender, down to the last detail? Do you think these children are doing OK? I don't think they are. Do you think they will dream about prompting instead? I don't think that's quite how it works, and they could already do that, so it wouldn't be "a dream," would it? And anyway, even creating a "good prompt" for a 3D animated movie idea has already been automated.
+
+Like the title says, if it were somehow possible to join a war against AI, I would enlist the same day. Not even a tiny bit of hesitation would cross my mind. I'm aware that the scenarios in which such a thing would be feasible are pretty much fantasy land, especially in the current political landscape, but still, I wanted to say as much. I want the AI corporations to know that I am far from being alone in thinking this way. I'm aware we are not a threat to trillion-dollar corporations, but I want them to know we are here, and our numbers are only growing. To be precise, our numbers are growing thanks to them, with every society-dismantling step they take as they make humanity sucumb to this gilded progress.

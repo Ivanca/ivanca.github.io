@@ -6,7 +6,7 @@ layout: page
 
 <div>{{ content }}</div>
 
-<h3>Meet the author</h3>
+<h3>The author</h3>
 <div class="post-author staff">
 	{% assign author_id = page.author_staff_member | prepend: "/staff_members/" | append: "/" %}
 	{% assign author = site.staff_members | where: "url", author_id | first %}

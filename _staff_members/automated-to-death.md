@@ -1,5 +1,5 @@
 ---
-name: Automated To Death
+name: AutomatedToDeath
 image: "/images/yo.png"
 ---
 

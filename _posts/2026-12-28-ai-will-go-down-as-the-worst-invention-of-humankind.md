@@ -1,5 +1,5 @@
 ---
-title: AI will go down as the worst invention of mankind, yes even worse than that other one.
+title: AI will go down as the worst invention of humankind, yes even worse than that other one.
 date: 2026-12-28 00:00:00
 categories:
   - AI

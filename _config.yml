@@ -1,7 +1,7 @@
 # ----
 # Site
 
-title: Automated To Death
+title: \@Automated To Death
 url: "https://ivanca.github.io"
 baseurl:
 google_analytics_key:
@@ -14,9 +14,9 @@ description: Automated To Death is a journey through the end of the world.
 author:
   name:
   email:
-  twitter: # twitter username without the @ symbol
+  twitter: automated2death
 social:
-  name: Automated To Death
+  name: \@Automated To Death
   links:
     - https://github.com/ivanca/ivanca.github.io
 
